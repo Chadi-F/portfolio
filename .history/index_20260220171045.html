@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">Portfolio</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content container">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-title">Chadi Faour</h1>
+        <p class="hero-tagline">Designer & Developer</p>
+        <p class="hero-desc">I craft digital experiences that are beautiful, functional, and user-focused.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View my work</a>
+          <a href="#contact" class="btn btn-secondary">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-shape"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container section-grid">
+        <h2 class="section-title">About me</h2>
+        <div class="about-content">
+          <p class="about-lead">I'm a creative professional with a passion for turning ideas into polished products.</p>
+          <p>With experience in design and development, I bridge the gap between aesthetics and functionality. I believe in clean code, thoughtful UX, and attention to detail.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title">Skills & tools</h2>
+        <ul class="skills-list">
+          <li><span>HTML / CSS</span></li>
+          <li><span>JavaScript</span></li>
+          <li><span>React</span></li>
+          <li><span></span></li>
+          <li><span>UI / UX Design</span></li>
+          <li><span>Responsive Design</span></li>
+          <li><span>Git</span></li>
+          <li><span></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title">Selected work</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">01</div>
+            </div>
+            <div class="project-info">
+              <h3>Project One</h3>
+              <p>A brief description of the project, the problem it solves, and the tech used.</p>
+              <a href="#" class="project-link">View project →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">02</div>
+            </div>
+            <div class="project-info">
+              <h3>Project Two</h3>
+              <p>Another project highlight with focus on design and development outcomes.</p>
+              <a href="#" class="project-link">View project →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">03</div>
+            </div>
+            <div class="project-info">
+              <h3>Project Three</h3>
+              <p>Showcase of collaboration, iteration, and delivery of a product or feature.</p>
+              <a href="#" class="project-link">View project →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <h2 class="section-title">Let's connect</h2>
+        <p class="contact-text">Have a project in mind or want to say hello? I'd love to hear from you.</p>
+        <div class="contact-links">
+          <a href="mailto:hello@example.com" class="contact-link">hello@example.com</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-link">LinkedIn</a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="contact-link">GitHub</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener" class="contact-link">Twitter</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Portfolio. Built with HTML, CSS & a lot of coffee.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
